@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BgSoftLabs.Simula.API/BgSoftLabs.Simula.API.csproj" />
+    <Project Path="src/BgSoftLabs.Simula.Application/BgSoftLabs.Simula.Application.csproj" />
+    <Project Path="src/BgSoftLabs.Simula.Domain/BgSoftLabs.Simula.Domain.csproj" />
+    <Project Path="src/BgSoftLabs.Simula.Infrastructure/BgSoftLabs.Simula.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BgSoftLabs.Simula.UnitTests/BgSoftLabs.Simula.UnitTests.csproj" />
+  </Folder>
+</Solution>
